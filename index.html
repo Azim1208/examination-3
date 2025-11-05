@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Project for Examination N-3</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <section class="container">
+    <header>
+        <h1 class="logo">Products</h1>
+        <div class="menu">
+            <div class="search">
+                <input type="text" id="searchInput" placeholder="Search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <button id="addProduct" class="addProduct">+</button>
+        </div>
+    </header>
+    <main>
+        <h2>Product-List</h2>
+        <section class="products"></section>
+    </main>
+    <div>
+        <div class="modal hidden">
+            <h3 id="modalTitle">New Product</h3>
+            <form action="#" id="productForm">
+                <input type="text" id="name" placeholder="Enter name of product">
+                <input type="text" id="price" placeholder="Enter price of product">
+                <input type="text" id="image" placeholder="Enter URL of the product"> 
+                <textarea name="" id="description" cols="30"></textarea>
+                <button type="submit">Save</button>
+                <button type="button" id="cancelModal">Cancel</button>
+            </form>
+        </div>
+    </div>
+    </section>
+    <script src="./script.js"></script>
+</body>
+</html>

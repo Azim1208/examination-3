@@ -1,0 +1,184 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 30px 100px;
+    background-color: rgb(132, 84, 177);
+}
+
+.container {
+    width: 100%;
+    height: auto;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: 600;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: aqua;
+}
+
+.search>input {
+    padding: 10px 35px;
+    width: 300px;
+    height: 36px;
+    font-size: 16px;
+    border: 1px solid gray;
+    border-radius: 10px;
+}
+
+.search {
+    position: relative;
+}
+
+.search>i {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    color: gray;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+}
+
+.menu>button {
+    background-color: rgb(6, 124, 197);
+    padding: 0px 35px;
+    border: none;
+    color: white;
+    font-size: 28px;
+    border-radius: 10px;
+}
+
+.menu>button:hover {
+    cursor: pointer;
+    background-color: rgb(6, 93, 147);
+}
+
+main{
+    background-color: rgb(202, 152, 248);
+}
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    height: auto;
+    justify-content: space-between;
+    padding: 20px 0px;
+    gap: 50px 0px;
+}
+
+img {
+    width: 370px;
+    height: 390px;
+    object-fit: cover;
+}
+
+.modal {
+    width: 600px;
+    height: 500px;
+    position: absolute;
+    z-index: 1;
+    top: 100px;
+    background-color: rgb(6, 124, 197);
+    text-align: center;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.modal>form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.modal>form>input,
+textarea {
+    padding: 10px 20px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+}
+
+.modal-area {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hidden {
+    display: none;
+}
+
+.modal>form>button {
+    padding: 10px 20px;
+    font-size: 18px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.modal>form>button[type="submit"] {
+    background-color: #28a745;
+    color: white;
+}
+
+.modal>form>button[type="submit"]:hover {
+    background-color: #218838;
+}
+
+#cancelModal {
+    background-color: #dc3545;
+    color: white;
+}
+
+#cancelModal:hover {
+    background-color: #c82333;
+}
+
+.card {
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card button {
+    padding: 5px 10px;
+    margin-left: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.card .edit-btn {
+    background-color: #ffc107;
+    color: white;
+}
+
+.card .edit-btn:hover {
+    background-color: #e0a800;
+}
+
+.card .delete-btn {
+    background-color: #dc3545;
+    color: white;
+}
+
+.card .delete-btn:hover {
+    background-color: #c82333;
+}
